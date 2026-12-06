@@ -11,11 +11,14 @@ payload:
   - +.adobesc.com
   - +.adobess.com
   - +.behance.net
+  - +.browserleaks.com
   - +.cloudflare.com
   - +.creativecloud.com
+  - +.dnsleaktest.com
   - +.falixsrv.me
   - +.ftcdn.net
   - +.hsreplay.net
+  - +.ipleak.net
   - +.linux.do
   - +.lowendtalk.com
   - +.oraclecloud.com
@@ -26,12 +29,17 @@ payload:
   - +.typekit.net
   - +.unraid.net
   - +.z-library.sk
+  - api.ipify.org
+  - api64.ipify.org
   - beszel.whalehu.com
   - bitwarden.whalehu.com
   - cc.whalehu.com
   - cookiecloud.whalehu.com
   - drop.whalehu.com
   - homegd.whalehu.com
+  - icanhazip.com
+  - ifconfig.me
+  - ipinfo.io
   - ntfy.whalehu.com
   - status.whalehu.com
   - trek.whalehu.com
